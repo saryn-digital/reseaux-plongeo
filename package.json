@@ -1,0 +1,12 @@
+{
+  "name": "reseaux-plongeo",
+  "private": true,
+  "type": "module",
+  "description": "Réseaux sociaux automatiques Plongéo (Facebook + Instagram)",
+  "dependencies": {
+    "@fontsource/inter-tight": "^5.2.0",
+    "@resvg/resvg-js": "^2.6.2",
+    "satori": "^0.12.2",
+    "sharp": "^0.34.0"
+  }
+}
