@@ -43,7 +43,7 @@ if (commande === "preparer") {
   rmSync(sortie, { recursive: true, force: true }); mkdirSync(sortie, { recursive: true });
   const sujet = prochain();
   const { posts, story } = await rendre(new Atelier(), sujet, sortie, `${jour}-${sujet.id}`);
-  const pub = { dossier: DOSSIER, jour, sujet: sujet.id, post: { images: posts, legende: sujet.legende }, storiesApres: [story] };
+  const pub = { dossier: DOSSIER, jour, sujet: sujet.id, post: { images: posts, legende: sujet.legende, reseaux: sujet.reseaux }, storiesApres: [story] };
   writeFileSync(join(sortie, "publication.json"), JSON.stringify(pub, null, 2));
   console.log(`✓ préparé : « ${sujet.id} » (${posts.length} visuel${posts.length > 1 ? "s" : ""} + 1 story)`);
 

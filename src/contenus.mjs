@@ -15,6 +15,26 @@ export const CONTENUS = [
     legende: legende("Un client hésite rarement sur le prix d'une piscine qu'il voit déjà chez lui.\n\nOn prépare Plongéo : une photo du jardin, quatre repères, et le bassin apparaît en perspective, aux vraies cotes. De quoi montrer le projet au rendez-vous, pas une semaine après."),
   },
   {
+    id: "fonctionnalites",
+    // Publié à la main sur Instagram (@plongeo_app) le 5 décembre 2026 : le robot ne le reposte que sur Facebook.
+    reseaux: ["facebook"],
+    post: [
+      ["texte", { grandSymbole: true, surtitre: "FONCTIONNALITÉS", titre: "Ce que Plongéo fera pour vous.", texte: "Glissez pour découvrir." }],
+      ["pleinePhoto", { photo: "apres-cote.jpg", etiquette: "1 · IMPLANTATION", titre: "Le bassin sur la photo.", texte: "Quatre repères sur les piquets : le bassin se cale en perspective, aux vraies cotes." }],
+      ["capture", { photo: "f-atelier.jpg", ratio: 900 / 727, etiquette: "2 · VUE PLAN", titre: "Escaliers et banquettes.", texte: "Droit, d'angle, roman, plage : ils s'aimantent aux murs, marche par marche." }],
+      ["capture", { photo: "f-plage.jpg", ratio: 1000 / 425, etiquette: "3 · RENDU", titre: "Un rendu réaliste.", texte: "Reflets du ciel, ombres du soleil, margelles, plages et revêtements." }],
+      ["capture", { photo: "f-volet.jpg", ratio: 1000 / 364, etiquette: "4 · COUVERTURES", titre: "Volets et terrasses.", texte: "La couverture du bassin, montrée ouverte ou fermée." }],
+      ["capture", { photo: "f-textures.jpg", ratio: 1000 / 440, etiquette: "5 · VOS MATÉRIAUX", titre: "Vos dalles en texture.", texte: "Une photo de la dalle sur fond uni suffit. Elle reste privée à votre compte." }],
+      ["capture", { photo: "f-plans.jpg", ratio: 1400 / 820, etiquette: "6 · PLANS", titre: "Le plan coté en PDF.", texte: "Vue de dessus et coupes, avec les pièces à sceller." }],
+      ["capture", { photo: "f-catalogue.jpg", ratio: 760 / 688, etiquette: "7 · CATALOGUES", titre: "Votre catalogue fournisseurs.", texte: "Importé depuis Excel : vous choisissez filtration et traitement par référence." }],
+      ["capture", { photo: "f-fiche.jpg", ratio: 1200 / 980, etiquette: "8 · FICHE PROJET", titre: "Tout le projet sur une page.", texte: "Bassin, revêtement, construction, équipements, dans le dossier du client." }],
+      ["texte", { surtitre: "9 · BIENTÔT", titre: "Le dossier de déclaration préalable.", texte: "Préparé à partir de la même implantation." }],
+      ["texte", { grandSymbole: true, surtitre: "BIENTÔT", titre: "Plongéo arrive.", texte: "Suivez-nous pour le lancement · plongeo.fr" }],
+    ],
+    story: ["texte", { grandSymbole: true, surtitre: "FONCTIONNALITÉS", titre: "9 choses que Plongéo fera pour vous.", texte: "À voir dans notre dernier post." }],
+    legende: legende("Ce que Plongéo fera pour vous, en 9 points 👇\n\n1. Implantation sur photo : quatre repères, le bassin en perspective aux vraies cotes.\n2. Vue Plan : escaliers droits, d'angle, romans, plages, qui s'aimantent aux murs.\n3. Rendu réaliste : reflets, ombres, margelles, revêtements.\n4. Couvertures : volets et terrasses mobiles.\n5. Vos matériaux : une photo de votre dalle devient une texture, privée à votre compte.\n6. Plan coté PDF, avec les pièces à sceller.\n7. Votre catalogue fournisseurs, importé depuis Excel.\n8. Une fiche projet par client.\n9. Bientôt : le dossier de déclaration préalable.\n\nGlissez pour voir chaque écran."),
+  },
+  {
     id: "avant-apres-1",
     post: [
       ["pleinePhoto", { photo: "avant.jpg", etiquette: "AVANT", titre: "Un jardin.", texte: "La photo prise au rendez-vous, sans rien de plus." }],

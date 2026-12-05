@@ -94,7 +94,8 @@ export class Atelier {
 
   /** Capture de l'outil posée en carte sur fond nuit, titre au-dessus (coulisses). */
   capture({ photo: p, ratio, etiquette, titre, texte, flou = 0, haut = 1350 }) {
-    const l = 920, hc = Math.round(l / ratio);
+    const max = haut > 1400 ? 1000 : 600; // hauteur maxi de la capture
+    const l = Math.min(920, Math.round(max * ratio)), hc = Math.round(l / ratio);
     const grand = haut > 1400;
     return this.png(h("div", { width: 1080, height: haut, background: NUIT, flexDirection: "column", padding: grand ? "150px 80px 0" : "72px 80px 0" },
       lueur(C.bleu, 0.38, 1500, { left: -210, top: haut * 0.25 }),
@@ -104,7 +105,7 @@ export class Atelier {
         etiquette ? pastille(etiquette) : null,
         h("div", { fontSize: 66, fontWeight: 800, lineHeight: 1.05, letterSpacing: -1.5 }, titre),
         texte ? h("div", { fontSize: 32, fontWeight: 500, lineHeight: 1.38, color: C.gris }, texte) : null),
-      h("div", { marginTop: 54, width: l, height: hc, borderRadius: 28, overflow: "hidden", border: "2px solid rgba(255,255,255,0.14)", boxShadow: "0 30px 80px rgba(0,0,0,0.55)" },
+      h("div", { marginTop: 54, alignSelf: "center", width: l, height: hc, borderRadius: 28, overflow: "hidden", border: "2px solid rgba(255,255,255,0.14)", boxShadow: "0 30px 80px rgba(0,0,0,0.55)" },
         img(photo(p), { width: l, height: hc, objectFit: "cover", filter: flou ? `blur(${flou}px)` : "none" }))),
       pied(undefined, haut)), 1080, haut);
   }
