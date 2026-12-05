@@ -15,6 +15,7 @@ depuis GitHub Actions (aucun ordinateur allumé).
 
 ## Réglages
 
+- Instagram : **@plongeo_app** (compte professionnel, à relier à la page Facebook).
 - `src/config.json` : identifiant de la page Facebook, portefeuille Meta « Plongéo » (1471358151087048).
 - Secret GitHub `META_TOKEN_PLONGEO` : clé de l'utilisateur système « Publieur Plongéo ».
 
